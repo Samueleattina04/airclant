@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<title>Preventivo – Sito web Airclant</title>
+<style>
+  @page { size: A4; margin: 16mm 16mm 18mm 16mm; }
+  :root { --ink:#231f20; --muted:#6b6b6b; --line:#e3e3e3; --accent:#0e6f78; --soft:#f4f7f7; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.45; margin: 0; }
+  .wrap { max-width: 178mm; margin: 0 auto; }
+  header { display:flex; justify-content:space-between; align-items:flex-start; border-bottom: 2px solid var(--ink); padding-bottom: 10px; }
+  header img { height: 30px; }
+  .from { text-align:right; font-size: 8.5pt; color: var(--muted); }
+  .from strong { color: var(--ink); font-size: 9.5pt; }
+  h1 { font-size: 20pt; margin: 22px 0 2px; letter-spacing: -.3px; }
+  .sub { color: var(--muted); margin: 0 0 16px; }
+  .meta { display:grid; grid-template-columns: 1fr 1fr; gap: 12px; background: var(--soft); padding: 12px 14px; border-radius: 6px; margin-bottom: 18px; }
+  .meta div span { display:block; font-size: 8pt; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); }
+  h2 { font-size: 11.5pt; text-transform: uppercase; letter-spacing: .8px; color: var(--accent); margin: 16px 0 6px; }
+  p { margin: 0 0 8px; }
+  table { width:100%; border-collapse: collapse; }
+  th { text-align:left; font-size: 8pt; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); border-bottom: 1px solid var(--ink); padding: 6px 6px; }
+  td { vertical-align: top; border-bottom: 1px solid var(--line); padding: 6px 6px; }
+  td.n { width: 22px; color: var(--muted); }
+  td.p, th.p { text-align:right; white-space: nowrap; width: 80px; font-variant-numeric: tabular-nums; }
+  td b { display:block; margin-bottom: 2px; }
+  td ul { margin: 2px 0 0 16px; padding: 0; color: #3d3d3d; font-size: 9pt; }
+  tr { page-break-inside: avoid; }
+  .tot td { border: none; padding: 5px 6px; }
+  .tot .l { text-align:right; color: var(--muted); }
+  .tot .grand td { font-size: 12pt; font-weight: 700; border-top: 2px solid var(--ink); padding-top: 9px; }
+  .grand .l { color: var(--ink) !important; }
+  .cols { display:grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .box { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; page-break-inside: avoid; }
+  .box h3 { margin: 0 0 6px; font-size: 10pt; }
+  .box ul { margin: 0 0 0 16px; padding: 0; font-size: 9pt; }
+  .opt td.p { color: var(--accent); }
+  .note { font-size: 8.5pt; color: var(--muted); }
+  .sign { display:grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-top: 22px; page-break-inside: avoid; }
+  .sign div { border-top: 1px solid var(--ink); padding-top: 6px; font-size: 8.5pt; color: var(--muted); }
+  .ph { background: #fff4c2; padding: 0 3px; border-radius: 2px; }
+  .pb { page-break-before: always; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="assets/logo-airclant.svg" alt="Airclant">
+  <div class="from">
+    <strong><span class="ph">[Nome studio / Ragione sociale]</span></strong><br>
+    <span class="ph">[Indirizzo]</span> · P.IVA <span class="ph">[00000000000]</span><br>
+    <span class="ph">[email]</span> · <span class="ph">[telefono]</span>
+  </div>
+</header>
+
+<h1>Preventivo realizzazione sito web</h1>
+<p class="sub">Nuovo sito istituzionale e catalogo prodotti <strong>airclant.it</strong> su piattaforma WordPress</p>
+
+<div class="meta">
+  <div><span>Cliente</span>Airclant<br><span class="ph">[Ragione sociale, sede, P.IVA]</span></div>
+  <div><span>Preventivo n.</span><span class="ph">[2026/__]</span> del 18/12/2026<br><span>Validità</span>30 giorni dalla data di emissione</div>
+</div>
+
+<h2>Obiettivo del progetto</h2>
+<p>Realizzare il nuovo sito di Airclant che comunichi il posizionamento <em>Premium</em> del brand (Qualità, Professionalità, Lealtà), presenti l'intera gamma di soluzioni per il Comfort Sostenibile e diventi uno strumento di lavoro per la rete commerciale: un'area riservata per i partner, una pagina per le autocandidature e una mappa che aiuti il cliente finale a trovare il punto vendita autorizzato più vicino.</p>
+
+<h2>Mappa del sito</h2>
+<div class="cols">
+  <div class="box">
+    <h3>Pagine pubbliche</h3>
+    <ul>
+      <li>Home</li>
+      <li>Chi siamo – Storia e valori</li>
+      <li>Prodotti (pagina indice + 8 categorie)</li>
+      <li>Agevolazioni e vantaggi fiscali</li>
+      <li>Trova un punto vendita</li>
+      <li>Diventa partner (autocandidature)</li>
+      <li>Contatti</li>
+      <li>Privacy policy · Cookie policy</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>Categorie prodotto</h3>
+    <ul>
+      <li>Climatizzatori</li>
+      <li>Caldaie a metano / GPL</li>
+      <li>Pompe di calore aria-acqua</li>
+      <li>Pompe di calore per ACS</li>
+      <li>Solare termico</li>
+      <li>Caldaie a biomassa policombustibili</li>
+      <li>Ventilconvettori</li>
+      <li>VMC – Ventilazione meccanica controllata</li>
+    </ul>
+    <p class="note" style="margin-top:6px">+ Area riservata partner (accesso su approvazione)</p>
+  </div>
+</div>
+
+<h2 class="pb">Dettaglio attività ed economico</h2>
+<table>
+  <thead><tr><th></th><th>Attività</th><th class="p">Importo</th></tr></thead>
+  <tbody>
+    <tr><td class="n">1</td><td><b>Analisi e architettura dei contenuti</b>
+      <ul><li>Incontro di avvio, raccolta materiali, definizione sitemap e struttura delle pagine</li><li>Organizzazione del catalogo per categorie e attributi tecnici</li></ul></td><td class="p">€ 150,00</td></tr>
+    <tr><td class="n">2</td><td><b>Web design UI/UX</b>
+      <ul><li>Progettazione grafica su Figma partendo dalla bozza presentata: Home e template delle pagine interne</li><li>Versioni desktop, tablet e smartphone coerenti con l'identità del marchio</li><li>Fino a 2 giri di revisione inclusi</li></ul></td><td class="p">€ 400,00</td></tr>
+    <tr><td class="n">3</td><td><b>Sviluppo WordPress e pagine istituzionali</b>
+      <ul><li>Installazione e configurazione di WordPress su hosting host.it, tema e plugin selezionati</li><li>Realizzazione di Home, Chi siamo / Storia, Contatti (modulo con antispam e mappa), pagine legali</li><li>Pannello di gestione semplice per aggiornare i contenuti in autonomia</li></ul></td><td class="p">€ 350,00</td></tr>
+    <tr><td class="n">4</td><td><b>Catalogo prodotti (vetrina, no e-commerce)</b>
+      <ul><li>8 categorie prodotto con pagina dedicata e template scheda prodotto (galleria, caratteristiche, dati tecnici, scheda PDF scaricabile)</li><li>Filtri per categoria e richiesta informazioni direttamente dalla scheda</li><li>Caricamento fino a 40 schede prodotto con materiali forniti dal cliente</li></ul></td><td class="p">€ 400,00</td></tr>
+    <tr><td class="n">5</td><td><b>Area riservata partner</b>
+      <ul><li>Richiesta di registrazione con approvazione manuale da parte di Airclant (nessun accesso automatico)</li><li>Libreria documentale protetta: manuali tecnici, dichiarazioni e documentazione per le agevolazioni, divisa per categoria</li><li>Notifiche email su nuove richieste di accesso; possibilità di revocare gli accessi</li></ul></td><td class="p">€ 400,00</td></tr>
+    <tr><td class="n">6</td><td><b>Pagina "Diventa partner"</b>
+      <ul><li>Presentazione dei vantaggi della collaborazione</li><li>Modulo di autocandidatura con profilo (centro assistenza, agenzia di commercio, punto vendita), zona di interesse e allegati</li></ul></td><td class="p">€ 150,00</td></tr>
+    <tr><td class="n">7</td><td><b>Pagina "Agevolazioni e vantaggi fiscali"</b>
+      <ul><li>Pagina dedicata agli incentivi applicabili alla gamma (detrazioni fiscali, Conto Termico, ecc.) con collegamenti ai prodotti idonei e invito al contatto</li></ul></td><td class="p">€ 100,00</td></tr>
+    <tr><td class="n">8</td><td><b>Trova un punto vendita (store locator)</b>
+      <ul><li>Mappa interattiva dei punti vendita autorizzati con ricerca per città / CAP e indicazioni stradali</li><li>Gestione dei punti vendita dal pannello: aggiunta, modifica e rimozione in autonomia</li></ul></td><td class="p">€ 250,00</td></tr>
+    <tr><td class="n">9</td><td><b>SEO di base, privacy e prestazioni</b>
+      <ul><li>Ottimizzazione SEO on-page, sitemap XML, collegamento a Google Search Console e Analytics</li><li>Banner cookie e consenso conforme al GDPR</li><li>Ottimizzazione velocità, certificato SSL, protezioni di sicurezza di base</li></ul></td><td class="p">€ 150,00</td></tr>
+    <tr><td class="n">10</td><td><b>Messa online e formazione</b>
+      <ul><li>Test su browser e dispositivi, pubblicazione su airclant.it</li><li>Sessione di formazione (1 ora) sull'aggiornamento di contenuti, prodotti, punti vendita e documenti riservati</li></ul></td><td class="p">€ 100,00</td></tr>
+  </tbody>
+</table>
+<table class="tot" style="margin-top:6px">
+  <tr><td class="l">Totale imponibile</td><td class="p">€ 2.450,00</td></tr>
+  <tr><td class="l">Sconto riservato</td><td class="p">– € 150,00</td></tr>
+  <tr class="grand"><td class="l">Totale progetto (IVA esclusa)</td><td class="p">€ 2.300,00</td></tr>
+</table>
+<p class="note" style="text-align:right">IVA 22% esclusa.</p>
+
+<h2>Servizi annuali (esclusi dal progetto)</h2>
+<table class="opt">
+  <thead><tr><th>Servizio</th><th class="p">Importo</th></tr></thead>
+  <tbody>
+    <tr><td><b>Dominio airclant.it + hosting WordPress su host.it</b>
+      <ul><li>Registrazione del dominio, piano hosting e caselle email secondo il piano scelto</li></ul></td><td class="p"><span class="ph">€ ___ /anno</span></td></tr>
+    <tr><td><b>Piano manutenzione e assistenza</b> (consigliato)
+      <ul><li>Aggiornamenti di WordPress, tema e plugin; monitoraggio sicurezza e disponibilità del sito</li><li>Backup automatici giornalieri con ripristino in caso di necessità</li><li>Fino a 4 ore annue di piccole modifiche ai contenuti</li></ul></td><td class="p"><span class="ph">€ 350,00 /anno</span></td></tr>
+  </tbody>
+</table>
+
+<h2>Non incluso nel preventivo</h2>
+<ul style="margin:0 0 0 16px;padding:0">
+  <li>Stesura dei testi (copywriting), servizi fotografici e video: i contenuti sono forniti da Airclant</li>
+  <li>Testi legali di privacy e cookie policy (consigliato un servizio dedicato, es. iubenda)</li>
+  <li>Traduzioni e versioni in altre lingue</li>
+  <li>Caricamento di schede prodotto oltre le 40 incluse e campagne di advertising</li>
+  <li>Funzionalità e-commerce</li>
+</ul>
+
+<h2>Tempi di realizzazione</h2>
+<table>
+  <tbody>
+    <tr><td style="width:150px"><b>Settimane 1–2</b></td><td>Analisi, raccolta materiali e grafica definitiva su Figma</td></tr>
+    <tr><td><b>Settimane 3–5</b></td><td>Sviluppo WordPress, catalogo, area riservata, store locator</td></tr>
+    <tr><td><b>Settimana 6</b></td><td>Caricamento contenuti, test, formazione e messa online</td></tr>
+  </tbody>
+</table>
+<p class="note" style="margin-top:6px">Circa 6 settimane dall'accettazione. I tempi dipendono dalla consegna dei materiali (testi, foto, schede tecniche, elenco punti vendita).</p>
+
+<h2>Condizioni di pagamento</h2>
+<ul style="margin:0 0 0 16px;padding:0">
+  <li>40% all'accettazione del preventivo</li>
+  <li>30% all'approvazione della grafica</li>
+  <li>30% alla messa online del sito</li>
+</ul>
+<p style="margin-top:8px">Al termine del progetto il sito, i contenuti e il dominio restano di proprietà di Airclant.</p>
+
+<div class="sign">
+  <div>Luogo e data</div>
+  <div>Timbro e firma per accettazione – Airclant</div>
+</div>
+
+</div>
+</body>
+</html>
